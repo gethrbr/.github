@@ -10,5 +10,3 @@ harbor local
 ```
 
 If Harbor saves you from repeating yourself, a ⭐ on [the repo](https://github.com/gethrbr/harbor) helps other people find it.
-
-Also from us: [context-tax](https://github.com/gethrbr/context-tax), which shows what Claude Code sends before your first prompt, and [deckhand](https://github.com/gethrbr/deckhand), free agent skills for keeping rule files honest.
